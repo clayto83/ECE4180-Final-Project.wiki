@@ -1,0 +1,15 @@
+Welcome to the ECE4180-Final-Project wiki!
+
+Nirmal Karthik and Clayton Walker (Section B)
+
+Parts List
+
+Schematic
+
+Source Code on main file in GitHub repository
+
+Breadboard (with audio jack and speaker)
+![image](https://github.com/clayto83/ECE4180-Final-Project/assets/153334468/cffd1fd6-58b3-4e67-8813-7dd3987e0b38)
+
+Demo Video
+![image](https://github.com/clayto83/ECE4180-Final-Project/assets/153334468/5bcc2e60-f77f-4ab1-a7bf-f2e76723157f)
