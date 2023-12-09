@@ -3,6 +3,14 @@ Welcome to the ECE4180-Final-Project wiki!
 Nirmal Karthik and Clayton Walker (Section B)
 
 Parts List
+ - Mbed
+ - SD Card
+ - Class D Audio Amp
+ - Speaker
+ - Audio Jack
+ - uLCD Display
+ - Bluetooth Module
+ - Barrel Jack (5V external Power Supply)
 
 Schematic
 
