@@ -13,6 +13,7 @@ Parts List
  - Barrel Jack (5V external Power Supply)
 
 Schematic
+![Schematic](https://github.com/clayto83/ECE4180-Final-Project/assets/153336072/df57a6d5-310a-49e9-8a46-569908f7ac6a)
 
 Source Code on main file in GitHub repository
 
