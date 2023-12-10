@@ -2,6 +2,14 @@ Welcome to the ECE4180-Final-Project wiki!
 
 Nirmal Karthik and Clayton Walker (Section B)
 
+Our Project:
+The purpose of our project is to create a Bluetooth media player with the following functionality:
+ - Plays Wav Files from an SD card
+ - Includes a Display to show the name of the file playing
+ - Outputs the audio via a speaker and an audio jack
+ - The user can use Bluetooth to pause/play, or skip/replay songs via the Bluefruit GUI
+
+
 Parts List
  - Mbed
  - SD Card
