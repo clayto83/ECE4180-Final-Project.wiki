@@ -29,7 +29,7 @@ Schematic
 Source Code on main file in GitHub repository
 
 Breadboard (with audio jack and speaker)
-![image](https://github.com/clayto83/ECE4180-Final-Project/assets/153334468/cffd1fd6-58b3-4e67-8813-7dd3987e0b38)
+![Breadboard](https://github.com/clayto83/ECE4180-Final-Project/assets/153336072/d0245765-c59a-443f-9de5-6e4a603a5d7b)
 
 Demo Video
 ![image](https://github.com/clayto83/ECE4180-Final-Project/assets/153334468/5bcc2e60-f77f-4ab1-a7bf-f2e76723157f)
