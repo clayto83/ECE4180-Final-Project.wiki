@@ -9,7 +9,7 @@ The purpose of our project is to create a Bluetooth media player with the follow
  - Outputs the audio via a speaker and an audio jack
  - The user can use Bluetooth to pause/play, skip/replay songs, or adjust the volume via the Bluefruit GUI
 
-It accomplishes this using the Mbed with RTOS threads for the Bluetooth, the LCD, and the audio output.  We also needed to make some modifications to the wave_player library to enable the pause/play, skip/replat, and volume adjustment features.  The hardware we used is listed below along with a schematic and picture of our breadboard.
+It accomplishes this using the Mbed with RTOS threads for the Bluetooth, the LCD, and the audio output.  We also needed to make some modifications to the wave_player library to enable the pause/play, skip/replay, and volume adjustment features.  The hardware we used is listed below along with a schematic and picture of our breadboard.
 
 One way this project could be improved to in the future include adding support for mp3 files as this is a more common format.  However, this would most likely require additional hardware as the Mbed does not have enough memory to support RTOS and software decoding of mp3 files. Another adjustment would be to include a progress bar for each song beneath the playing or paused icon; however, we are unsure of how this could be accomplished as it would require a way to find the length of each wav file before playing it.  
 
