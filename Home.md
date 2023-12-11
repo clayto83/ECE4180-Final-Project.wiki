@@ -24,7 +24,7 @@ Parts List
  - Barrel Jack (5V external Power Supply)
 
 Schematic
-
+![Schematic](https://github.com/clayto83/ECE4180-Final-Project/assets/153336072/762b4500-04fc-47bf-b687-92576d9a0190)
 
 Source Code on main file in GitHub repository
 
@@ -33,4 +33,3 @@ Breadboard (with audio jack and speaker)
 
 Demo Video
 ![image](https://github.com/clayto83/ECE4180-Final-Project/assets/153334468/5bcc2e60-f77f-4ab1-a7bf-f2e76723157f)
-![Schematic](https://github.com/clayto83/ECE4180-Final-Project/assets/153336072/4d53dd62-d85a-46fd-a263-24d1d8ffefc3)
