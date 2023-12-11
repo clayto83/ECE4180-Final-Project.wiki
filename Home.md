@@ -11,7 +11,10 @@ The purpose of our project is to create a Bluetooth media player with the follow
 
 It accomplishes this using the Mbed with RTOS threads for the Bluetooth, the LCD, and the audio output.  We also needed to make some modifications to the wave_player library to enable the pause/play, skip/replat, and volume adjustment features.  The hardware we used is listed below along with a schematic and picture of our breadboard.
 
-One way this project could be improved to in the future include adding support for mp3 files as this is a more common format.  However, this would most likely require additional hardware as the Mbed does not have enough memory to support RTOS and software decoding of mp3 files.  Another improvement which could be made is volume adjustment.  This could be done by driving a separate signal to the class D audio amplifier to control for the volume, or could be done via the wav player class; although the class does not have this specific functionality encoded so it would likely require a workaround.
+One way this project could be improved to in the future include adding support for mp3 files as this is a more common format.  However, this would most likely require additional hardware as the Mbed does not have enough memory to support RTOS and software decoding of mp3 files. Another adjustment would be to include a progress bar for each song beneath the playing or paused icon; however, we are unsure of how this could be accomplished as it would require a way to find the length of each wav file before playing it.  
+
+Bluefruit GUI Control Mapping:
+![GUI_Controls](https://github.com/clayto83/ECE4180-Final-Project/assets/153336072/ec17ba67-e3b1-41d5-aeb9-7fb5f77cd9bd)
 
 Parts List
  - Mbed
