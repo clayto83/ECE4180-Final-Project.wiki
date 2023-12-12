@@ -35,4 +35,4 @@ Breadboard (with audio jack and speaker)
 ![Breadboard](https://github.com/clayto83/ECE4180-Final-Project/assets/153336072/a8b7a55a-a676-45c3-abd1-143d56def38f)
 
 Demo Video
-https://youtu.be/8MhhAuW9DZ0?si=KKrjj8BSh_vS-TFM
+https://youtu.be/HZ342wipqWI
